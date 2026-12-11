@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('file') {
             steps {
-                sh 'mkdir folder'
+                sh 'mkdir folder2'
             }
         }
         stage('git') {
